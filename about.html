@@ -11,10 +11,8 @@
 </head>
 <body>
   <canvas id="bg"></canvas>
-  <div class="hud"></div>
-  <div class="hud-clock" id="clock"></div>
 
-  <header class="site-header">
+  <header class="nav-pill">
     <a href="index.html" class="logo">ASE</a>
     <button class="menu-btn" aria-label="Toggle menu" onclick="document.querySelector('.nav').classList.toggle('open')">☰</button>
     <nav class="nav">
@@ -27,118 +25,57 @@
 
   <main>
     <section class="hero">
-      <h1>About <span>ASE</span></h1>
-      <p>Advanced Software Engineering, Department of Information Science and Engineering, NMIT.</p>
-    </section>
-
-    <section class="about-intro">
-      <h2 class="section-title">About ASE</h2>
-      <p>Write 2 to 3 approved sentences here: what ASE is, its connection to the Information Science and Engineering department, and the activities and learning opportunities it supports.</p>
-    </section>
-
-    <section class="cards">
-      <div class="card tilt">
-        <div class="icon">🔭</div>
-        <h2>Vision</h2>
-        <p>Write the approved vision statement here.</p>
-      </div>
-      <div class="card tilt">
-        <div class="icon">🎯</div>
-        <h2>Mission</h2>
-        <p>Write the approved mission statement here.</p>
+      <p class="eyebrow">NMIT · Information Science and Engineering</p>
+      <h1>Advanced<br>Software<br><span>Engineering</span></h1>
+      <p class="lead">Write one approved line about ASE here.</p>
+      <div class="btns">
+        <a class="btn" href="#about">Explore</a>
+        <a class="btn ghost" href="#teams">Meet the team</a>
       </div>
     </section>
 
-    <section class="objectives">
-      <h2 class="section-title">Objectives</h2>
-      <div class="team-grid">
-        <div class="card tilt">
-          <div class="icon">💡</div>
-          <h3>Objective One</h3>
-          <p>Short approved text.</p>
+    <div class="marquee">
+      <div class="track">
+        <span>LEARN</span><span>COLLABORATE</span><span>EXPLORE</span><span>INNOVATE</span>
+        <span>LEARN</span><span>COLLABORATE</span><span>EXPLORE</span><span>INNOVATE</span>
+      </div>
+    </div>
+
+    <section id="about">
+      <p class="label">01 / ABOUT</p>
+      <h2 class="title">About ASE</h2>
+      <p class="text">Write 2 to 3 approved sentences here: what ASE is, its connection to the Information Science and Engineering department, and the activities and learning opportunities it supports.</p>
+    </section>
+
+    <section>
+      <p class="label">02 / VISION AND MISSION</p>
+      <div class="duo">
+        <div class="spot">
+          <div class="num">VISION</div>
+          <h3>Our Vision</h3>
+          <p>Write the approved vision statement here.</p>
         </div>
-        <div class="card tilt">
-          <div class="icon">🤝</div>
-          <h3>Objective Two</h3>
-          <p>Short approved text.</p>
-        </div>
-        <div class="card tilt">
-          <div class="icon">🚀</div>
-          <h3>Objective Three</h3>
-          <p>Short approved text.</p>
-        </div>
-        <div class="card tilt">
-          <div class="icon">🏆</div>
-          <h3>Objective Four</h3>
-          <p>Short approved text.</p>
+        <div class="spot">
+          <div class="num">MISSION</div>
+          <h3>Our Mission</h3>
+          <p>Write the approved mission statement here.</p>
         </div>
       </div>
     </section>
 
-    <section class="team">
-      <h2 class="section-title">Faculty Coordinators</h2>
-      <div class="team-grid">
-        <div class="profile tilt">
-          <div class="avatar">AB</div>
-          <h3>Name Here</h3>
-          <p class="role">Designation</p>
-        </div>
-        <div class="profile tilt">
-          <div class="avatar">CD</div>
-          <h3>Name Here</h3>
-          <p class="role">Designation</p>
-        </div>
-        <div class="profile tilt">
-          <div class="avatar">EF</div>
-          <h3>Name Here</h3>
-          <p class="role">Designation</p>
-        </div>
+    <section>
+      <p class="label">03 / OBJECTIVES</p>
+      <div class="grid">
+        <div class="spot"><div class="num">01</div><h3>Learning</h3><p>Short approved text.</p></div>
+        <div class="spot"><div class="num">02</div><h3>Collaboration</h3><p>Short approved text.</p></div>
+        <div class="spot"><div class="num">03</div><h3>Exploration</h3><p>Short approved text.</p></div>
+        <div class="spot"><div class="num">04</div><h3>Innovation</h3><p>Short approved text.</p></div>
       </div>
     </section>
 
-    <section class="team">
-      <h2 class="section-title">Core Team</h2>
-      <div class="team-grid">
-        <div class="profile tilt">
-          <div class="avatar">PR</div>
-          <h3>Name Here</h3>
-          <p class="role">President</p>
-        </div>
-        <div class="profile tilt">
-          <div class="avatar">VP</div>
-          <h3>Name Here</h3>
-          <p class="role">Vice-President</p>
-        </div>
-        <div class="profile tilt">
-          <div class="avatar">SE</div>
-          <h3>Name Here</h3>
-          <p class="role">Secretary</p>
-        </div>
-      </div>
-    </section>
+    <div id="teams"></div>
+  </main>
 
-    <section class="team">
-      <h2 class="section-title">Technical Team</h2>
-
-      <h3 class="domain">Full-Stack Development</h3>
-      <div class="team-grid">
-        <div class="profile tilt">
-          <div class="avatar">FL</div>
-          <h3>Name Here</h3>
-          <p class="role">Team Lead</p>
-        </div>
-        <div class="profile tilt">
-          <div class="avatar">FM</div>
-          <h3>Name Here</h3>
-          <p class="role">Member</p>
-        </div>
-      </div>
-
-      <h3 class="domain">Cloud Computing</h3>
-      <div class="team-grid">
-        <div class="profile tilt">
-          <div class="avatar">CL</div>
-          <h3>Name Here</h3>
-          <p class="role">Team Lead</p>
-        </div>
-        <div class="profile tilt">
+  <footer class="site-footer">
+    <p><strong>Advanced Software Engineering (ASE)</strong></p>
+    <p>Department of Information Science and Engineering,
