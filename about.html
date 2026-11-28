@@ -11,7 +11,10 @@
 </head>
 <body>
   <canvas id="bg"></canvas>
-    <header class="site-header">
+  <div class="hud"></div>
+  <div class="hud-clock" id="clock"></div>
+
+  <header class="site-header">
     <a href="index.html" class="logo">ASE</a>
     <button class="menu-btn" aria-label="Toggle menu" onclick="document.querySelector('.nav').classList.toggle('open')">☰</button>
     <nav class="nav">
@@ -28,7 +31,7 @@
       <p>Advanced Software Engineering, Department of Information Science and Engineering, NMIT.</p>
     </section>
 
-        <section class="about-intro">
+    <section class="about-intro">
       <h2 class="section-title">About ASE</h2>
       <p>Write 2 to 3 approved sentences here: what ASE is, its connection to the Information Science and Engineering department, and the activities and learning opportunities it supports.</p>
     </section>
@@ -71,7 +74,8 @@
         </div>
       </div>
     </section>
-        <section class="team">
+
+    <section class="team">
       <h2 class="section-title">Faculty Coordinators</h2>
       <div class="team-grid">
         <div class="profile tilt">
@@ -91,7 +95,8 @@
         </div>
       </div>
     </section>
-        <section class="team">
+
+    <section class="team">
       <h2 class="section-title">Core Team</h2>
       <div class="team-grid">
         <div class="profile tilt">
@@ -137,79 +142,3 @@
           <p class="role">Team Lead</p>
         </div>
         <div class="profile tilt">
-          <div class="avatar">CM</div>
-          <h3>Name Here</h3>
-          <p class="role">Member</p>
-        </div>
-      </div>
-
-      <h3 class="domain">Mobile Development</h3>
-      <div class="team-grid">
-        <div class="profile tilt">
-          <div class="avatar">ML</div>
-          <h3>Name Here</h3>
-          <p class="role">Team Lead</p>
-        </div>
-        <div class="profile tilt">
-          <div class="avatar">MM</div>
-          <h3>Name Here</h3>
-          <p class="role">Member</p>
-        </div>
-      </div>
-    </section>
-
-    <section class="team">
-      <h2 class="section-title">Design and Media</h2>
-      <h3 class="domain">UI/UX, Video and Branding</h3>
-      <div class="team-grid">
-        <div class="profile tilt">
-          <div class="avatar">UX</div>
-          <h3>Name Here</h3>
-          <p class="role">UI/UX Lead</p>
-        </div>
-        <div class="profile tilt">
-          <div class="avatar">VD</div>
-          <h3>Name Here</h3>
-          <p class="role">Video Lead</p>
-        </div>
-        <div class="profile tilt">
-          <div class="avatar">BR</div>
-          <h3>Name Here</h3>
-          <p class="role">Branding Lead</p>
-        </div>
-      </div>
-    </section>
-
-    <section class="team">
-      <h2 class="section-title">Operations and Logistics</h2>
-      <h3 class="domain">Events and Outreach</h3>
-      <div class="team-grid">
-        <div class="profile tilt">
-          <div class="avatar">EV</div>
-          <h3>Name Here</h3>
-          <p class="role">Events Lead</p>
-        </div>
-        <div class="profile tilt">
-          <div class="avatar">OU</div>
-          <h3>Name Here</h3>
-          <p class="role">Outreach Lead</p>
-        </div>
-        <div class="profile tilt">
-          <div class="avatar">LG</div>
-          <h3>Name Here</h3>
-          <p class="role">Logistics Lead</p>
-        </div>
-      </div>
-    </section>
-  </main>
-    <footer class="site-footer">
-    <p><strong>Advanced Software Engineering (ASE)</strong></p>
-    <p>Department of Information Science and Engineering, NMIT</p>
-    <p class="footer-links">
-      <a href="index.html">Home</a> · <a href="about.html">About</a> · <a href="#">I-Solve</a> · <a href="#">Join Us</a>
-    </p>
-  </footer>
-
-  <script type="module" src="scene.js"></script>
-</body>
-</html>
