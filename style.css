@@ -174,3 +174,20 @@ main { padding-top: 70px; }
   .nav.open { display: flex; }
   .nav a { padding: 12px 0; }
 }
+.about-intro { padding-bottom: 40px; }
+.about-intro p {
+  max-width: 700px;
+  color: #b8c2d9;
+  line-height: 1.7;
+  margin: 0;
+}
+
+.icon {
+  font-size: 2rem;
+  margin-bottom: 12px;
+}
+
+.objectives { padding-bottom: 80px; }
+.objectives .card { padding: 24px; }
+.objectives h3 { margin: 0 0 8px; color: #4fd1ff; }
+.objectives p { margin: 0; }
