@@ -191,3 +191,82 @@ main { padding-top: 70px; }
 .objectives .card { padding: 24px; }
 .objectives h3 { margin: 0 0 8px; color: #4fd1ff; }
 .objectives p { margin: 0; }
+:root { --pink: #ff2fd6; --cyan: #2fe9ff; --purple: #7c3cff; }
+
+body { background: #05010f; color: #d9d4f5; }
+
+.hero h1 { text-shadow: 0 0 24px rgba(255, 47, 214, 0.6); }
+.hero h1 span,
+.section-title,
+.card h2,
+.objectives h3,
+.logo {
+  color: var(--cyan);
+  text-shadow: 0 0 12px rgba(47, 233, 255, 0.6);
+}
+
+/* HUD style panels */
+.card,
+.profile {
+  position: relative;
+  background: rgba(12, 5, 32, 0.75);
+  border: 1px solid rgba(47, 233, 255, 0.35);
+  border-radius: 6px;
+  box-shadow: 0 0 18px rgba(124, 60, 255, 0.25), inset 0 0 20px rgba(255, 47, 214, 0.06);
+  transition: transform 0.15s ease-out, border-color 0.2s, box-shadow 0.2s;
+}
+.card:hover,
+.profile:hover {
+  border-color: var(--pink);
+  box-shadow: 0 0 28px rgba(255, 47, 214, 0.45);
+}
+.card::before,
+.profile::before,
+.card::after,
+.profile::after {
+  content: "";
+  position: absolute;
+  width: 18px;
+  height: 18px;
+  pointer-events: none;
+}
+.card::before,
+.profile::before {
+  top: -1px;
+  left: -1px;
+  border-top: 2px solid var(--pink);
+  border-left: 2px solid var(--pink);
+}
+.card::after,
+.profile::after {
+  bottom: -1px;
+  right: -1px;
+  border-bottom: 2px solid var(--cyan);
+  border-right: 2px solid var(--cyan);
+}
+
+.avatar {
+  background: linear-gradient(135deg, var(--pink), var(--cyan));
+  box-shadow: 0 0 20px rgba(255, 47, 214, 0.6);
+}
+
+.site-header { border-bottom: 1px solid rgba(47, 233, 255, 0.35); }
+.nav a:hover,
+.nav a:focus-visible,
+.nav a.active { border-bottom-color: var(--pink); }
+
+.profile .role,
+.card p,
+.hero p,
+.about-intro p { color: #c9c2ee; }
+
+/* Fade-in animation */
+.reveal { opacity: 0; }
+.reveal.show {
+  opacity: 1;
+  animation: rise 0.7s ease backwards;
+}
+@keyframes rise {
+  from { opacity: 0; transform: translateY(30px); }
+  to { opacity: 1; transform: none; }
+}
