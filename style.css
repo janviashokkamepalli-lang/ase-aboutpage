@@ -48,3 +48,48 @@ main {
 }
 .card h2 { margin-top: 0; color: #4fd1ff; }
 .card p { color: #b8c2d9; line-height: 1.6; }
+.team { padding-bottom: 80px; }
+
+.section-title {
+  font-size: 2rem;
+  margin: 0 0 24px;
+  color: #4fd1ff;
+}
+
+.team-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 24px;
+}
+
+.profile {
+  background: rgba(255, 255, 255, 0.06);
+  border: 1px solid rgba(255, 255, 255, 0.15);
+  backdrop-filter: blur(10px);
+  border-radius: 16px;
+  padding: 24px;
+  text-align: center;
+  transition: transform 0.15s ease-out;
+}
+
+.avatar {
+  width: 96px;
+  height: 96px;
+  margin: 0 auto 16px;
+  border-radius: 50%;
+  background: linear-gradient(135deg, #7c5cff, #4fd1ff);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.6rem;
+  font-weight: bold;
+}
+
+.profile h3 { margin: 0 0 4px; }
+.profile .role { margin: 0; color: #b8c2d9; }
+.domain {
+  margin: 32px 0 16px;
+  color: #b8c2d9;
+  font-size: 1.1rem;
+  font-weight: normal;
+}
